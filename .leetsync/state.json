@@ -1,18 +1,44 @@
 {
   "v": 1,
-  "updatedAt": 1798622368992,
+  "updatedAt": 1798622668872,
   "devices": {
     "830651af-d9ca-489a-be05-a4e7044de65e": {
-      "lastSeen": 1798622368354
+      "lastSeen": 1798622668415
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "2053": {
+      "attempts": 3,
+      "bestMemory": "18.3 MB (Beats 42%)",
+      "bestRuntime": "9 ms (Beats 34%)",
+      "date": "2026-12-30",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-30",
+      "folderName": "2053-Kth-Distinct-String-in-an-Array",
+      "language": "C++",
+      "number": 2053,
+      "slug": "kth-distinct-string-in-an-array",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "title": "Kth Distinct String in an Array",
+      "at": 1798622668415
+    }
+  },
+  "achievements": {
+    "first_blood": 1798622381943
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-30"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "72d3ba78-103b-46e3-b0a4-2e5d9a67ea53",
