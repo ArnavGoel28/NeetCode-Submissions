@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "updatedAt": 1798622368992,
+  "devices": {
+    "830651af-d9ca-489a-be05-a4e7044de65e": {
+      "lastSeen": 1798622368354
+    }
+  },
+  "problems": {},
+  "achievements": {},
+  "sheets": {},
+  "days": [],
+  "bests": {
+    "longestStreak": 0,
+    "pushes": 0
+  },
+  "identity": {
+    "installId": "72d3ba78-103b-46e3-b0a4-2e5d9a67ea53",
+    "at": 1798568968425,
+    "name": "code_majesty",
+    "nameAt": 1798622023395
+  }
+}
