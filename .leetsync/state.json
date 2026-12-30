@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798655669155,
+  "updatedAt": 1798655969167,
   "devices": {
     "830651af-d9ca-489a-be05-a4e7044de65e": {
-      "lastSeen": 1798655668435
+      "lastSeen": 1798655968430
     }
   },
   "problems": {
@@ -26,11 +26,12 @@
         "Counting"
       ],
       "title": "Kth Distinct String in an Array",
-      "at": 1798655668435
+      "at": 1798655968430
     }
   },
   "achievements": {
-    "first_blood": 1798622381943
+    "first_blood": 1798622381943,
+    "night_owl": 1798655670414
   },
   "sheets": {},
   "days": [
