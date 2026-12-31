@@ -1,16 +1,16 @@
 {
   "v": 1,
-  "updatedAt": 1798736900019,
+  "updatedAt": 1798736969151,
   "devices": {
     "830651af-d9ca-489a-be05-a4e7044de65e": {
-      "lastSeen": 1798736899213
+      "lastSeen": 1798736968424
     }
   },
   "problems": {
     "1791": {
-      "attempts": 1,
-      "bestMemory": "134.4 MB (Beats 5%)",
-      "bestRuntime": "130 ms (Beats 5%)",
+      "attempts": 2,
+      "bestMemory": "98.8 MB (Beats 94%)",
+      "bestRuntime": "0 ms (Beats 100%)",
       "date": "2026-12-31",
       "difficulty": "Easy",
       "firstSolvedOn": "2026-12-31",
@@ -18,12 +18,12 @@
       "language": "C++",
       "number": 1791,
       "slug": "find-center-of-star-graph",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Graph Theory"
       ],
       "title": "Find Center of Star Graph",
-      "at": 1798736899213
+      "at": 1798736968424
     },
     "2053": {
       "attempts": 3,
@@ -44,7 +44,7 @@
         "Counting"
       ],
       "title": "Kth Distinct String in an Array",
-      "at": 1798736899213
+      "at": 1798736968424
     }
   },
   "achievements": {
@@ -58,7 +58,7 @@
   ],
   "bests": {
     "longestStreak": 2,
-    "pushes": 2
+    "pushes": 3
   },
   "identity": {
     "installId": "72d3ba78-103b-46e3-b0a4-2e5d9a67ea53",
