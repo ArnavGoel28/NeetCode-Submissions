@@ -1,12 +1,31 @@
 {
   "v": 1,
-  "updatedAt": 1798810435112,
+  "updatedAt": 1798810769385,
   "devices": {
     "830651af-d9ca-489a-be05-a4e7044de65e": {
-      "lastSeen": 1798810434651
+      "lastSeen": 1798810768423
     }
   },
   "problems": {
+    "278": {
+      "attempts": 1,
+      "bestMemory": "8 MB (Beats 30%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2027-01-01",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0278-First-Bad-Version",
+      "language": "C++",
+      "number": 278,
+      "slug": "first-bad-version",
+      "solutionCount": 1,
+      "tags": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "title": "First Bad Version",
+      "at": 1798810768423
+    },
     "1791": {
       "attempts": 2,
       "bestMemory": "98.8 MB (Beats 94%)",
@@ -23,7 +42,7 @@
         "Graph Theory"
       ],
       "title": "Find Center of Star Graph",
-      "at": 1798810434651
+      "at": 1798810768423
     },
     "2053": {
       "attempts": 3,
@@ -44,21 +63,23 @@
         "Counting"
       ],
       "title": "Kth Distinct String in an Array",
-      "at": 1798810434651
+      "at": 1798810768423
     }
   },
   "achievements": {
     "first_blood": 1798622381943,
-    "night_owl": 1798655670414
+    "night_owl": 1798655670414,
+    "on_fire": 1798810446958
   },
   "sheets": {},
   "days": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "bests": {
-    "longestStreak": 2,
-    "pushes": 3
+    "longestStreak": 3,
+    "pushes": 4
   },
   "identity": {
     "installId": "72d3ba78-103b-46e3-b0a4-2e5d9a67ea53",
